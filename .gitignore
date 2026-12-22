@@ -1,0 +1,5 @@
+/target/
+/dist/
+/save/
+.DS_Store
+*.tmp

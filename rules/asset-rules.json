@@ -1,0 +1,628 @@
+{
+  "schema": 1,
+  "slug": "psp",
+  "title": "PSP Installer",
+  "titles": {
+    "zh-CN": "PSP 安装器",
+    "zh-TW": "PSP 安裝器",
+    "ja": "PSP インストーラー"
+  },
+  "subtitle": "PlayStation Portable",
+  "accent": "#2a66c9",
+  "entries": [
+    {
+      "repo": "gizlet.io/idy/psp-fen-nu-de-xiao-niao",
+      "id": "io.gizlet.psp.fen-nu-de-xiao-niao",
+      "name": "Angry Birds",
+      "names": {
+        "zh-CN": "愤怒的小鸟",
+        "zh-TW": "憤怒鳥"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "max_bytes": 18576011,
+              "min_bytes": 18576011
+            }
+          ],
+          "sha256": [
+            "edd39d42d86aac50b38f100c23c1b1dbba4ca9c31b3c1bd885af6ee9c4a8c529"
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        },
+        {
+          "checks": [
+            {
+              "max_bytes": 32897024,
+              "min_bytes": 32897024
+            }
+          ],
+          "sha256": [
+            "4df95db9178ae55ac8fd1381f58503e54931b987d239521a61a1a887ede4e4f0"
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-ci-ke-xin-tiao-xue-yuan-play-han-hua-zu",
+      "id": "io.gizlet.psp.ci-ke-xin-tiao-xue-yuan-play-han-hua-zu",
+      "name": "Assassin's Creed: Bloodlines",
+      "names": {
+        "zh-CN": "刺客信条：血缘",
+        "zh-TW": "刺客教條：血緣"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "ULJM-05571",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-e-mo-chengx-li-dai-ji",
+      "id": "io.gizlet.psp.e-mo-chengx-li-dai-ji",
+      "name": "Castlevania: The Dracula X Chronicles",
+      "names": {
+        "zh-CN": "恶魔城 X 历代记",
+        "zh-TW": "惡魔城 X 歷代記"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "max_bytes": 797977236,
+              "min_bytes": 797977236,
+              "head_sha256": [
+                "4877caceb86bc18bbb2f9c2fd5a5b5f455e59ecca119d49e06fa7fd1692c3ae7"
+              ]
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-cha-bei-tou-yi-zhi-ban",
+      "id": "io.gizlet.psp.cha-bei-tou-yi-zhi-ban",
+      "name": "Cuphead Portable",
+      "names": {
+        "zh-CN": "茶杯头 Portable（PSP 民间版）",
+        "zh-TW": "茶杯頭 Portable（PSP 同人版）"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "max_bytes": 11655255,
+              "min_bytes": 11655255
+            }
+          ],
+          "sha256": [
+            "dccd86b426c310855592b70a725e4a69ee01c17e10d23907fa17b2d7f740a879"
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-dan-wan-lun-po",
+      "id": "io.gizlet.psp.dan-wan-lun-po",
+      "name": "Danganronpa: Trigger Happy Havoc",
+      "names": {
+        "zh-CN": "弹丸论破",
+        "zh-TW": "槍彈辯駁"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "max_bytes": 1334318595,
+              "min_bytes": 1334318595,
+              "head_sha256": [
+                "133750d569dc343295b26431ee9f1f82cb22ce44e2324e558941bdfd003ab425"
+              ]
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-long-zhuz-zhen-wu-dao-hui2",
+      "id": "io.gizlet.psp.long-zhuz-zhen-wu-dao-hui2",
+      "name": "Dragon Ball Z: Shin Budokai 2",
+      "names": {
+        "zh-CN": "龙珠 Z：真武道会 2",
+        "zh-TW": "七龍珠 Z：真武道會 2"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "ULJS-00107",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-zui-zhong-huan-xiang-zhan-lue-ban-shi-zi-zhan-zh",
+      "id": "io.gizlet.psp.zui-zhong-huan-xiang-zhan-lue-ban-shi-zi-zhan-zh",
+      "name": "Final Fantasy Tactics: The War of the Lions",
+      "names": {
+        "zh-CN": "最终幻想战略版：狮子战争",
+        "zh-TW": "最終幻想戰略版：獅子戰爭"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "max_bytes": 275579089,
+              "min_bytes": 275579089,
+              "head_sha256": [
+                "561a8c0725f55792a49c019d3d5f70444506c6bc9853fc6a7d73d397fe1a15a6"
+              ]
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-god-of-war-chains-of-olympus",
+      "id": "io.gizlet.psp.god-of-war-chains-of-olympus",
+      "name": "God of War: Chains of Olympus",
+      "names": {
+        "ja": "ゴッド・オブ・ウォー 落日の悲愴曲",
+        "zh-CN": "战神：奥林匹斯之链",
+        "zh-TW": "戰神：奧林帕斯之鏈"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "UCUS-98653",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        },
+        {
+          "checks": [
+            {
+              "contains": "UCES-00842",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        },
+        {
+          "checks": [
+            {
+              "contains": "ULJM-05348",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-gta-chinatown-wars",
+      "id": "io.gizlet.psp.gta-chinatown-wars",
+      "name": "Grand Theft Auto: Chinatown Wars",
+      "names": {
+        "ja": "グランド・セフト・オート チャイナタウン・ウォーズ",
+        "zh-CN": "侠盗猎车手：血战唐人街",
+        "zh-TW": "俠盜獵車手：血戰唐人街"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "ULJM-05604",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        },
+        {
+          "checks": [
+            {
+              "contains": "ULUS-10490",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        },
+        {
+          "checks": [
+            {
+              "contains": "ULES-01347",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-xia-dao-lie-che-zui-e-dou-shi-chuan-qi-v2-0",
+      "id": "io.gizlet.psp.xia-dao-lie-che-zui-e-dou-shi-chuan-qi-v2-0",
+      "name": "Grand Theft Auto: Vice City Stories",
+      "names": {
+        "zh-CN": "侠盗猎车手：罪恶都市传奇",
+        "zh-TW": "俠盜獵車手：罪惡都市傳奇"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "ULJM-05297",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-tou-wen-zid",
+      "id": "io.gizlet.psp.tou-wen-zid",
+      "name": "Initial D: Street Stage",
+      "names": {
+        "zh-CN": "头文字 D",
+        "zh-TW": "頭文字 D"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "ULJM-05093",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-gao-da-dui-gao-danext-plus-ri-ban",
+      "id": "io.gizlet.psp.gao-da-dui-gao-danext-plus-ri-ban",
+      "name": "Mobile Suit Gundam: Gundam vs. Gundam NEXT PLUS",
+      "names": {
+        "zh-CN": "高达 VS 高达 NEXT PLUS",
+        "zh-TW": "鋼彈 VS 鋼彈 NEXT PLUS"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "NPJH-50107",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-monster-hunter-portable",
+      "id": "io.gizlet.psp.monster-hunter-portable",
+      "name": "Monster Hunter Portable",
+      "names": {
+        "ja": "モンスターハンターポータブル",
+        "zh-CN": "怪物猎人 携带版",
+        "zh-TW": "魔物獵人 攜帶版"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "ULJM-05066",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        },
+        {
+          "checks": [
+            {
+              "contains": "ULUS-10084",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        },
+        {
+          "checks": [
+            {
+              "contains": "ULES-00318",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-guai-wu-lie-renp3",
+      "id": "io.gizlet.psp.guai-wu-lie-renp3",
+      "name": "Monster Hunter Portable 3rd",
+      "names": {
+        "zh-CN": "怪物猎人 P3",
+        "zh-TW": "魔物獵人 P3"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "max_bytes": 1323565056,
+              "min_bytes": 1323565056,
+              "head_sha256": [
+                "d58d7903435c51adfdfe1600d41efbdeb082ac00562869a41e86c35edcec0627"
+              ]
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-huo-ying-ren-zhe-ji-feng-chuan-jiu-ji-chong-ji-h",
+      "id": "io.gizlet.psp.huo-ying-ren-zhe-ji-feng-chuan-jiu-ji-chong-ji-h",
+      "name": "Naruto Shippuden: Ultimate Ninja Impact",
+      "names": {
+        "zh-CN": "火影忍者疾风传：究极冲击",
+        "zh-TW": "火影忍者疾風傳：究極衝擊"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "NPJH-50435",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-shan-ji-sai-che",
+      "id": "io.gizlet.psp.shan-ji-sai-che",
+      "name": "Ridge Racer",
+      "names": {
+        "zh-CN": "山脊赛车",
+        "zh-TW": "實感賽車"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "max_bytes": 626091276,
+              "min_bytes": 626091276,
+              "head_sha256": [
+                "206c47739c53cfda12ef6c55b22ae8bb3913e90194948f613ddf6edbf62faaa1"
+              ]
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-tie-quan6",
+      "id": "io.gizlet.psp.tie-quan6",
+      "name": "Tekken 6",
+      "names": {
+        "zh-CN": "铁拳 6",
+        "zh-TW": "鐵拳 6"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "contains": "ULUS-10466",
+              "head_bytes": 65536
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gizlet.io/idy/psp-yi-su6-na-bi-si-ting-de-fang-zhou-han-hua-ban",
+      "id": "io.gizlet.psp.yi-su6-na-bi-si-ting-de-fang-zhou-han-hua-ban",
+      "name": "Ys VI: The Ark of Napishtim",
+      "names": {
+        "zh-CN": "伊苏 6：纳比斯汀的方舟",
+        "zh-TW": "伊蘇 6：納比斯汀的方舟"
+      },
+      "asset": "rom",
+      "kind": "file",
+      "detect": [
+        {
+          "checks": [
+            {
+              "max_bytes": 368689152,
+              "min_bytes": 368689152,
+              "head_sha256": [
+                "2771821b7e968488e4528091af95a1f2765ff2975b57aff067251cb76a665a64"
+              ]
+            }
+          ],
+          "extensions": [
+            ".iso",
+            ".cso",
+            ".chd",
+            ".pbp"
+          ]
+        }
+      ]
+    }
+  ]
+}

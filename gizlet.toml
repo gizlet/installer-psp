@@ -1,0 +1,86 @@
+id = "io.gizlet.installer-psp"
+version = "0.1.0"
+name = "PSP Installer"
+kind = "app"
+category = "app"
+subcategories = ["installer"]
+platform = "native"
+permissions = [
+  "apps.read",
+  "apps.launch",
+  "status.read",
+  "assets.scan",
+  "store.install",
+]
+description = "Scans your TF2 card and USB drives via Gizlet OS's L1 index for your own PSP games (18 titles), then batch-installs matching Store launchers."
+color = "#2A66C9"
+license = "MIT"
+runtime = 1
+icon = "store/icon.png"
+cover = "store/cover.jpg"
+screenshots = [
+  "store/all.png",
+  "store/installable.png",
+  "store/installed.png",
+]
+
+[names]
+zh-CN = "PSP 安装器"
+zh-TW = "PSP 安裝器"
+ja = "PSP インストーラー"
+
+[descriptions]
+zh-CN = "通过质子 OS L1 文件索引无状态识别 TF2 卡或 U 盘中用户自备的 PSP 游戏文件（收录 18 款），一键单个或批量安装商店启动壳。"
+zh-TW = "透過質子 OS L1 檔案索引無狀態識別 TF2 卡或隨身碟中用戶自備的 PSP 遊戲檔案（收錄 18 款），一鍵單個或批次安裝商店啟動殼。"
+ja = "Gizlet OS の L1 ファイル索引で TF2 カード・USB 内の手持ち PSP ゲーム（全 18 作品）を照合し、対応ストアランチャーを一括インストールします。"
+
+[about]
+en = "store/about.en.md"
+zh-CN = "store/about.zh-CN.md"
+zh-TW = "store/about.zh-TW.md"
+ja = "store/about.ja.md"
+
+[[packages]]
+target = "aarch64-unknown-linux-gnu"
+tier = "lite"
+entry = "bin/gizlet-installer"
+
+[[controls]]
+button = "dpad"
+action = "Browse games in the list"
+actions = { zh-CN = "上下浏览游戏列表", zh-TW = "上下瀏覽遊戲列表", ja = "ゲーム一覧を上下に移動" }
+
+[[controls]]
+button = "a"
+action = "Install matched game or launch installed game"
+actions = { zh-CN = "安装匹配游戏或启动已安装游戏", zh-TW = "安裝匹配遊戲或啟動已安裝遊戲", ja = "一致したゲームをインストール／起動" }
+
+[[controls]]
+button = "x"
+action = "Batch-install all matched games"
+actions = { zh-CN = "批量安装所有可安装游戏", zh-TW = "批次安裝所有可安裝遊戲", ja = "一致した全ゲームを一括インストール" }
+
+[[controls]]
+button = "y"
+action = "Refresh L1 storage volume index"
+actions = { zh-CN = "刷新存储卷 L1 索引", zh-TW = "重新整理儲存卷 L1 索引", ja = "ストレージ L1 索引を更新" }
+
+[[controls]]
+button = "l"
+action = "Previous filter tab"
+actions = { zh-CN = "切换上一筛选标签", zh-TW = "切換上一篩選分頁", ja = "前のフィルタータブへ切替" }
+
+[[controls]]
+button = "r"
+action = "Next filter tab"
+actions = { zh-CN = "切换下一筛选标签", zh-TW = "切換下一篩選分頁", ja = "次のフィルタータブへ切替" }
+
+[[controls]]
+button = "select"
+action = "Switch between Chinese and English"
+actions = { zh-CN = "切换中文与英文界面", zh-TW = "切換中文與英文介面", ja = "表示言語を切替" }
+
+[[controls]]
+button = "b"
+action = "Quit installer"
+actions = { zh-CN = "退出安装器", zh-TW = "退出安裝器", ja = "インストーラーを終了" }
